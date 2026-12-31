@@ -1,0 +1,29 @@
+# CROWN Watch
+
+トヨタ クラウンの最新トピックスと歴代モデルのYouTube動画を自動収集する、非公式の静的ダッシュボード。APIキー不要。
+
+- **最新トピックス**: トヨタ公式 / 販売店公式(日本・米国) / メディア。時系列順。Global・日本・海外で切替
+- **YouTube**: 最新順・アクセス数順 × Global・日本・海外
+
+## ローカル実行
+
+```sh
+pip install -r scripts/requirements.txt
+(cd scripts && python fetch_data.py)
+python -m http.server -d site 8000
+```
+
+## 構成
+
+- `scripts/sources/topics.py` 取得元・検索語・ノイズ除外。販売店の追加は `JP_DEALERS` / `US_DEALERS` へ
+- `scripts/sources/youtube.py` 動画検索語と日本/海外の判定
+- `.github/workflows/update-dashboard.yml` 30分おきの更新とGitHub Pages公開
+
+## 既知の制約
+
+- 販売店情報はGoogle Newsに収録された公式サイトのみ。全販売店の網羅ではない
+- 台湾は各販売店の公式サイトが収録されていないため、TOYOTA TAIWANと和泰汽車(総代理店)の公式情報で代替
+- Google News経由の日付は掲載日であり、固定ページでは実際の公開日と異なることがある
+- YouTubeの投稿日は「3週間前」等の表示から逆算した概算。検索ページの構造変更で取得できなくなる可能性がある
+- 日本/海外の判定は動画タイトル・チャンネル名の言語に基づく推定
+- 見出しの和訳は収集時に非公式のGoogle翻訳エンドポイントで生成する機械翻訳。失敗分は次回以降に補完

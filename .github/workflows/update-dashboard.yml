@@ -1,0 +1,44 @@
+name: Update CROWN Watch
+
+on:
+  schedule:
+    # 30分おき(GitHub側の混雑により実際は数時間空くことがある)
+    - cron: "12,42 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r scripts/requirements.txt
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Fetch data
+        working-directory: scripts
+        env:
+          PREVIOUS_URL: ${{ steps.pages.outputs.base_url }}/data/latest.json
+        run: python fetch_data.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

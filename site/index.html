@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CROWN Watch</title>
+<meta name="description" content="トヨタ クラウンの最新トピックスと歴代モデルのYouTube動画を自動収集する非公式ダッシュボード">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23151320'/%3E%3Cpath d='M6 22 5 10l6 5 5-8 5 8 6-5-1 12z' fill='%23d3a678'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead__inner">
+    <svg class="masthead__mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M3 18 1.5 4 9 10l7-9 7 9 7.5-6L29 18z" fill="currentColor"/><path d="M3 21.5h26" stroke="currentColor" stroke-width="2"/></svg>
+    <h1>CROWN Watch</h1>
+    <p class="status"><span class="status__dot" id="dot"></span><span id="updated">読み込み中</span></p>
+  </div>
+</header>
+
+<main class="board">
+  <section class="panel" aria-labelledby="h-topics">
+    <div class="panel__head">
+      <h2 id="h-topics">最新トピックス</h2>
+      <span class="count" id="topics-count"></span>
+    </div>
+    <div class="controls">
+      <div class="seg" id="topics-region" role="group" aria-label="トピックスの地域"></div>
+    </div>
+    <ul class="topics" id="topics"></ul>
+    <button class="more" id="topics-more" type="button" hidden>さらに表示</button>
+  </section>
+
+  <section class="panel" aria-labelledby="h-videos">
+    <div class="panel__head">
+      <h2 id="h-videos">YouTube</h2>
+      <span class="count" id="videos-count"></span>
+    </div>
+    <div class="controls">
+      <div class="seg" id="videos-sort" role="group" aria-label="動画の並び順"></div>
+      <div class="seg" id="videos-region" role="group" aria-label="動画の地域"></div>
+    </div>
+    <ul class="videos" id="videos"></ul>
+    <button class="more" id="videos-more" type="button" hidden>さらに表示</button>
+  </section>
+</main>
+
+<footer>
+  <p>公開情報を自動収集した非公式ダッシュボードです。トヨタ自動車および販売店が運営するものではありません。記事の日付はGoogle News等の掲載日、動画の投稿時期はYouTubeの表示に基づく概算です。灰色の小さな見出しは機械翻訳です。</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
