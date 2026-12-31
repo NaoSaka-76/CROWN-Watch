@@ -109,7 +109,7 @@ nav a:hover { color: var(--ink); background: var(--raised); }
 .specs .gen-start { border-left: 2px solid var(--line); }
 .specs .group > * { padding-top: 6px; padding-bottom: 6px; background: var(--bg); }
 .specs .group > th:first-child { border-right-color: var(--bg); color: var(--accent); font-weight: 700; }
-.specs .line { display: flex; gap: 6px; }
+.specs .line { display: flex; gap: 6px; white-space: pre-line; }
 .specs .line b { flex: none; color: var(--accent); font-weight: 500; }
 .specs .none { color: var(--muted); }
 .note p { margin: 0 0 6px; }

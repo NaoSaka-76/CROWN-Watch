@@ -125,6 +125,10 @@
   [
    "Wikipedia トヨタ・クラウン（キャッチコピー）",
    "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3"
+  ],
+  [
+   "ネクステージ カタログ（13代目ハイブリッドのモーター）",
+   "https://www.nextage.jp/carcatalog/toyota/crown_hybrid/daa-gws204/10046105/"
   ]
  ],
  "cars": [
@@ -155,7 +159,11 @@
      "power": "272PS / 6,000rpm",
      "torque": "460N·m（46.9kgf·m）/ 2,000〜3,000rpm",
      "trans": "Direct Shift-6AT",
-     "drive": "4WD（E-Four Advanced）"
+     "drive": "4WD（E-Four Advanced）",
+     "motor": "前 1ZM\n後 1YM",
+     "motorTorque": "前 292N·m（29.8kgf·m）\n後 169N·m（17.2kgf·m）",
+     "motorPower": "前 83PS（61kW）\n後 80PS（59kW）",
+     "battery": "ニッケル水素電池 5Ah"
     },
     {
      "type": "AZSH34（発売時 AZSH35）",
@@ -165,7 +173,11 @@
      "power": "186PS / 6,000rpm",
      "torque": "221N·m（22.5kgf·m）/ 3,600〜5,200rpm",
      "trans": "電気式無段変速機",
-     "drive": "4WD（E-Four）"
+     "drive": "4WD（E-Four）",
+     "motor": "前 1VM\n後 4NM",
+     "motorTorque": "前 208N·m（21.2kgf·m）\n後 121N·m（12.3kgf·m）",
+     "motorPower": "前 136PS（100kW）\n後 54PS（40kW）",
+     "battery": "ニッケル水素電池 5Ah"
     }
    ]
   },
@@ -193,7 +205,11 @@
      "power": "186PS / 6,000rpm",
      "torque": "221N·m（22.5kgf·m）/ 3,600〜5,200rpm",
      "trans": "電気式無段変速機",
-     "drive": "4WD（E-Four）"
+     "drive": "4WD（E-Four）",
+     "motor": "前 3NM\n後 4NM",
+     "motorTorque": "前 202N·m（20.6kgf·m）\n後 121N·m（12.3kgf·m）",
+     "motorPower": "前 120PS（88kW）\n後 54PS（40kW）",
+     "battery": "ニッケル水素電池 5Ah"
     },
     {
      "type": "AZSH37W",
@@ -203,7 +219,11 @@
      "power": "177PS / 6,000rpm",
      "torque": "219N·m（22.3kgf·m）/ 3,600rpm",
      "trans": "電気式無段変速機",
-     "drive": "4WD（E-Four）"
+     "drive": "4WD（E-Four）",
+     "motor": "前 5NM\n後 4NM",
+     "motorTorque": "前 270N·m（27.5kgf·m）\n後 121N·m（12.3kgf·m）",
+     "motorPower": "前 182PS（134kW）\n後 54PS（40kW）",
+     "battery": "リチウムイオン電池 51Ah"
     }
    ],
    "note": "2026年9月の公式カタログではHEVの型式がAZSD35Wと表示されています。"
@@ -231,16 +251,24 @@
      "cc": "2,487cc",
      "power": "185PS / 6,000rpm",
      "torque": "225N·m（22.9kgf·m）/ 4,200〜5,000rpm",
-     "trans": "マルチステージハイブリッドトランスミッション"
+     "trans": "マルチステージハイブリッドトランスミッション",
+     "motor": "2NM",
+     "motorTorque": "300N·m（30.6kgf·m）",
+     "motorPower": "180PS（132kW）",
+     "battery": "リチウムイオン電池 4.3Ah"
     },
     {
      "type": "KZSM30",
-     "code": "燃料電池（FCB130）＋モーター",
-     "form": "燃料電池（エンジンなし）",
+     "code": "なし（燃料電池 FCB130）",
+     "form": "固体高分子形燃料電池",
      "cc": "該当なし",
-     "power": "モーター 182PS / 6,940rpm",
-     "torque": "モーター 300N·m（30.6kgf·m）/ 0〜3,267rpm",
-     "trans": "なし（電動駆動）"
+     "power": "燃料電池スタック 174PS（128kW）",
+     "torque": "該当なし",
+     "trans": "なし（電動駆動）",
+     "motor": "3KM",
+     "motorTorque": "300N·m（30.6kgf·m）/ 0〜3,267rpm",
+     "motorPower": "182PS（134kW）/ 6,940rpm",
+     "battery": "リチウムイオン電池 4.0Ah"
     }
    ]
   },
@@ -271,7 +299,11 @@
      "power": "190PS / 6,000rpm",
      "torque": "236N·m（24.1kgf·m）/ 4,300〜4,500rpm",
      "trans": "電気式無段変速機",
-     "drive": "4WD（E-Four）"
+     "drive": "4WD（E-Four）",
+     "motor": "前 5NM\n後 4NM",
+     "motorTorque": "前 270N·m（27.5kgf·m）\n後 121N·m（12.3kgf·m）",
+     "motorPower": "前 182PS（134kW）\n後 54PS（40kW）",
+     "battery": "ニッケル水素電池 5Ah"
     },
     {
      "type": "AZSH39W",
@@ -281,7 +313,11 @@
      "power": "177PS / 6,000rpm",
      "torque": "219N·m（22.3kgf·m）/ 3,600rpm",
      "trans": "電気式無段変速機",
-     "drive": "4WD（E-Four）"
+     "drive": "4WD（E-Four）",
+     "motor": "前 5NM\n後 4NM",
+     "motorTorque": "前 270N·m（27.5kgf·m）\n後 121N·m（12.3kgf·m）",
+     "motorPower": "前 182PS（134kW）\n後 54PS（40kW）",
+     "battery": "リチウムイオン電池 51Ah（総電力量17.4kWh）"
     }
    ]
   },
@@ -310,7 +346,11 @@
      "cc": "3,456cc",
      "power": "299PS / 6,600rpm",
      "torque": "356N·m（36.3kgf·m）/ 5,100rpm",
-     "trans": "マルチステージハイブリッドトランスミッション"
+     "trans": "マルチステージハイブリッドトランスミッション",
+     "motor": "2NM",
+     "motorTorque": "300N·m（30.6kgf·m）",
+     "motorPower": "180PS（132kW）",
+     "battery": "リチウムイオン電池 3.6Ah"
     },
     {
      "type": "AZSH20／AZSH21（4WD）",
@@ -320,7 +360,11 @@
      "power": "184PS / 6,000rpm",
      "torque": "221N·m（22.5kgf·m）/ 3,800〜5,400rpm",
      "trans": "電気式無段変速機",
-     "drive": "FR／4WD"
+     "drive": "FR／4WD",
+     "motor": "1KM",
+     "motorTorque": "300N·m（30.6kgf·m）",
+     "motorPower": "143PS（105kW）",
+     "battery": "ニッケル水素電池 6.5Ah"
     },
     {
      "type": "ARS220",
@@ -364,7 +408,11 @@
      "cc": "2,493cc",
      "power": "178PS / 6,000rpm",
      "torque": "221N·m（22.5kgf·m）/ 4,200〜4,800rpm",
-     "trans": "電気式無段変速機"
+     "trans": "電気式無段変速機",
+     "motor": "1KM",
+     "motorTorque": "300N·m（30.6kgf·m）",
+     "motorPower": "143PS（105kW）",
+     "battery": "ニッケル水素電池 6.5Ah"
     },
     {
      "type": "GRS210／GRS211（4WD）",
@@ -416,7 +464,11 @@
      "cc": "3,456cc",
      "power": "296PS / 6,400rpm",
      "torque": "368N·m（37.5kgf·m）/ 4,800rpm",
-     "trans": "電気式無段変速機"
+     "trans": "電気式無段変速機",
+     "motor": "1KM",
+     "motorTorque": "275N·m（28.0kgf·m）",
+     "motorPower": "200PS（147kW）",
+     "battery": "ニッケル水素電池（容量は未確認）"
     },
     {
      "type": "GRS204",
@@ -547,7 +599,8 @@
      "trans": "4速AT",
      "drive": "FR／4WD"
     }
-   ]
+   ],
+   "note": "2001年8月に追加されたマイルドハイブリッド車（JKS175）は、表に含めていません。"
   },
   {
    "gen": 11,

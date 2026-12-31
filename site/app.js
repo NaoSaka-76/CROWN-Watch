@@ -175,6 +175,7 @@
     const values = c.engines.map((e) => e[key] || c[key]);
     return values.every((v) => v === values[0]) ? values[0] : values;
   };
+  const electric = (key) => (c) => (c.engines.some((e) => e[key]) ? c.engines.map((e) => e[key] || "なし") : "なし");
   const each = (key) => (c) => c.engines.map((e) => e[key]);
   const SPEC_ROWS = [
     ["型式", each("type"), true],
@@ -188,6 +189,9 @@
     ["最大出力 / 発生回転数", each("power"), true], ["最大トルク / 発生回転数", each("torque"), true],
     ["駆動系"],
     ["トランスミッション", perEngine("trans"), true], ["駆動方式", perEngine("drive"), true],
+    ["電動系"],
+    ["モーター型式", electric("motor"), true], ["モーター最大トルク", electric("motorTorque"), true],
+    ["モーター最大出力", electric("motorPower"), true], ["駆動用バッテリー", electric("battery"), true],
   ];
   const genLabel = (g) => (g === 16 ? "16代目（現行）" : g === 1 ? "初代" : g + "代目");
   function specCell(value, numbered) {
@@ -195,7 +199,7 @@
     lines.forEach((v, i) => {
       const line = el("span", "line");
       if (numbered && lines.length > 1) line.append(el("b", "", String.fromCharCode(0x2460 + i)));
-      line.append(el("span", v ? "" : "none", v || "—"));
+      line.append(el("span", v && v !== "なし" ? "" : "none", v || "—"));
       td.append(line);
     });
     return td;
