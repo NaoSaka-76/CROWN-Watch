@@ -205,7 +205,7 @@
     th.scope = scope;
     return th;
   }
-  function renderSpecs({ cars, sources, catchphrases }) {
+  function renderSpecs({ cars, sources, generations }) {
     const table = el("table"), thead = el("thead"), tbody = el("tbody");
     const row = (label, cells) => {
       const tr = el("tr");
@@ -214,13 +214,23 @@
       cells.forEach((cell, i) => { if (i && cars[i - 1].gen !== cars[i].gen) cell.className = "gen-start"; });
       return tr;
     };
-    thead.append(
-      row("年代", cars.map((c) => {
-        const th = headCell(null, "col");
-        th.append(el("strong", "", genLabel(c.gen)), el("span", "", c.years), el("span", "catch", "「" + catchphrases[c.gen] + "」"));
-        return th;
-      })),
-      row("ボデー形状", cars.map((c) => headCell(c.body, "col"))));
+    // 年代は世代ごとに1つにまとめ、ボデー形状から列を分ける
+    const gens = el("tr");
+    gens.append(headCell("年代", "row"));
+    for (const g of new Set(cars.map((c) => c.gen))) {
+      const th = headCell(null, "colgroup"), box = el("div", "gen-head");
+      th.colSpan = cars.filter((c) => c.gen === g).length;
+      if (gens.children.length > 1) th.className = "gen-start";
+      box.append(el("strong", "", genLabel(g)), el("span", "", generations[g].years),
+        el("span", "catch", "「" + generations[g].catchphrase + "」"));
+      th.append(box);
+      gens.append(th);
+    }
+    thead.append(gens, row("ボデー形状", cars.map((c) => {
+      const th = headCell(c.body, "col");
+      if (c.years) th.append(el("span", "", c.years));
+      return th;
+    })));
     for (const [label, get, numbered] of SPEC_ROWS) {
       if (get) {
         tbody.append(row(label, cars.map((c) => specCell(get(c), numbered))));

@@ -23,7 +23,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .masthead { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--line); }
 .masthead__inner { max-width: 1440px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.masthead__mark { width: 42px; flex: none; }
+.masthead__mark { width: 34px; color: var(--accent); flex: none; }
 h1 { margin: 0; font: 700 2rem/1 var(--display); letter-spacing: .02em; }
 .status { margin: 0 0 0 auto; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
 .status__dot { width: 8px; height: 8px; border-radius: 50%; background: #55b98a; }
@@ -98,9 +98,11 @@ nav a:hover { color: var(--ink); background: var(--raised); }
 .specs th { background: var(--raised); font-weight: 500; }
 .specs thead th { position: sticky; z-index: 2; vertical-align: middle; white-space: nowrap; }
 .specs thead tr:first-child th { top: -1px; vertical-align: top; height: var(--row1-h); }
-.specs thead tr:last-child th { top: calc(var(--row1-h) - 2px); height: 44px; border-bottom: 2px solid var(--accent); color: var(--accent); font-weight: 700; }
+.specs thead tr:last-child th { top: calc(var(--row1-h) - 2px); height: 60px; border-bottom: 2px solid var(--accent); color: var(--accent); font-weight: 700; }
 .specs thead strong { display: block; font-size: .95rem; }
-.specs thead span { display: block; color: var(--muted); font-size: .76rem; }
+.specs thead span { display: block; color: var(--muted); font-size: .76rem; font-weight: 500; }
+/* 横スクロール中も、その世代の列が見えている間は世代名を左端に残す */
+.specs .gen-head { position: sticky; left: calc(var(--name-w) + 12px); width: fit-content; max-width: min(100%, 240px); }
 .specs thead .catch { color: var(--ink); font-size: .8rem; line-height: 1.4; white-space: normal; }
 .specs tr > th:first-child { position: sticky; left: 0; z-index: 1; min-width: var(--name-w); max-width: var(--name-w); border-right: 1px solid var(--line); }
 .specs thead tr > th:first-child { z-index: 3; color: var(--ink); font-weight: 700; }
@@ -122,7 +124,7 @@ nav a:hover { color: var(--ink); background: var(--raised); }
   .seg { max-width: 100%; overflow-x: auto; }
   nav { order: 3; width: 100%; }
   nav a { padding: 6px 10px 6px 0; }
-  .panel { scroll-margin-top: 142px; }
+  .panel { scroll-margin-top: 130px; }
   .masthead__inner, .board { padding-left: 12px; padding-right: 12px; }
   h1 { font-size: 1.6rem; }
   .status { margin-left: 0; width: 100%; }
