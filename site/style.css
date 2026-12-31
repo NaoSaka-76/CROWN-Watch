@@ -90,7 +90,34 @@ nav a:hover { color: var(--ink); background: var(--raised); }
 .score, .gen { color: var(--ink); font-weight: 700; }
 .note { margin: 0; padding: 14px 20px 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
 
+/* 歴代スペック: 見出し2行と項目名列を固定するため、表の枠内で縦横にスクロールさせる */
+.specs { --name-w: 150px; --row1-h: 62px; overflow: auto; max-height: calc(100vh - 170px); min-height: 360px; margin-top: 14px; border-top: 1px solid var(--line); overscroll-behavior-x: contain; }
+.specs table { border-collapse: separate; border-spacing: 0; font-size: .82rem; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.specs th, .specs td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.specs td { min-width: 218px; max-width: 270px; }
+.specs th { background: var(--raised); font-weight: 500; }
+.specs thead th { position: sticky; z-index: 2; vertical-align: middle; white-space: nowrap; }
+.specs thead tr:first-child th { top: -1px; height: var(--row1-h); }
+.specs thead tr:last-child th { top: calc(var(--row1-h) - 2px); height: 44px; border-bottom: 2px solid var(--accent); color: var(--accent); font-weight: 700; }
+.specs thead strong { display: block; font-size: .95rem; }
+.specs thead span { color: var(--muted); font-size: .76rem; }
+.specs tr > th:first-child { position: sticky; left: 0; z-index: 1; min-width: var(--name-w); max-width: var(--name-w); border-right: 1px solid var(--line); }
+.specs thead tr > th:first-child { z-index: 3; color: var(--ink); font-weight: 700; }
+.specs .gen-start { border-left: 2px solid var(--line); }
+.specs .group > * { padding-top: 6px; padding-bottom: 6px; background: var(--bg); }
+.specs .group > th:first-child { border-right-color: var(--bg); color: var(--accent); font-weight: 700; }
+.specs .line { display: flex; gap: 6px; }
+.specs .line b { flex: none; color: var(--accent); font-weight: 500; }
+.specs .none { color: var(--muted); }
+.note p { margin: 0 0 6px; }
+.note summary { cursor: pointer; color: var(--ink); }
+.note li { margin: 6px 0; }
+.note details a { text-decoration: underline; }
+
 @media (max-width: 560px) {
+  .specs { --name-w: 104px; max-height: calc(100vh - 210px); }
+  .specs th, .specs td { padding: 8px 9px; }
+  .specs td { min-width: 178px; }
   .seg { max-width: 100%; overflow-x: auto; }
   nav { order: 3; width: 100%; }
   nav a { padding: 6px 10px 6px 0; }

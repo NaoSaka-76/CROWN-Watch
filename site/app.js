@@ -170,6 +170,86 @@
 
   $("reviews-more").addEventListener("click", () => { shown.reviews += PAGE.reviews; renderReviews(); });
 
+  // 歴代スペック(手作業で整備した静的データ)。3番目がtrueの行は、エンジンごとの値を①②…で対応づける
+  const perEngine = (key) => (c) => {
+    const values = c.engines.map((e) => e[key] || c[key]);
+    return values.every((v) => v === values[0]) ? values[0] : values;
+  };
+  const each = (key) => (c) => c.engines.map((e) => e[key]);
+  const SPEC_ROWS = [
+    ["型式", each("type"), true],
+    ["ボデーサイズ（mm）"],
+    ["全長", (c) => c.length], ["全幅", (c) => c.width], ["全高", (c) => c.height],
+    ["ホイールベース", (c) => c.wheelbase], ["トレッド（前／後）", (c) => c.tread],
+    ["タイヤ"],
+    ["タイヤサイズ", (c) => c.tire],
+    ["エンジン"],
+    ["エンジン型式", each("code"), true], ["形式", each("form"), true], ["排気量", each("cc"), true],
+    ["最大出力 / 発生回転数", each("power"), true], ["最大トルク / 発生回転数", each("torque"), true],
+    ["駆動系"],
+    ["トランスミッション", perEngine("trans"), true], ["駆動方式", perEngine("drive"), true],
+  ];
+  const genLabel = (g) => (g === 16 ? "16代目（現行）" : g === 1 ? "初代" : g + "代目");
+  function specCell(value, numbered) {
+    const td = el("td"), lines = [].concat(value);
+    lines.forEach((v, i) => {
+      const line = el("span", "line");
+      if (numbered && lines.length > 1) line.append(el("b", "", String.fromCharCode(0x2460 + i)));
+      line.append(el("span", v ? "" : "none", v || "—"));
+      td.append(line);
+    });
+    return td;
+  }
+  function headCell(text, scope) {
+    const th = el("th", "", text);
+    th.scope = scope;
+    return th;
+  }
+  function renderSpecs({ cars, sources }) {
+    const table = el("table"), thead = el("thead"), tbody = el("tbody");
+    const row = (label, cells) => {
+      const tr = el("tr");
+      tr.append(headCell(label, "row"), ...cells);
+      // 世代の切れ目に区切り線を入れる
+      cells.forEach((cell, i) => { if (i && cars[i - 1].gen !== cars[i].gen) cell.className = "gen-start"; });
+      return tr;
+    };
+    thead.append(
+      row("年代", cars.map((c) => {
+        const th = headCell(null, "col");
+        th.append(el("strong", "", genLabel(c.gen)), el("span", "", c.years));
+        return th;
+      })),
+      row("ボデー形状", cars.map((c) => headCell(c.body, "col"))));
+    for (const [label, get, numbered] of SPEC_ROWS) {
+      if (get) {
+        tbody.append(row(label, cars.map((c) => specCell(get(c), numbered))));
+      } else {
+        const tr = el("tr", "group"), fill = el("td");
+        fill.colSpan = cars.length;
+        tr.append(headCell(label, "row"), fill);
+        tbody.append(tr);
+      }
+    }
+    table.append(thead, tbody);
+    $("specs").replaceChildren(table);
+    $("specs-count").textContent = "歴代" + cars.length + "タイプ";
+    const box = $("specs-notes"), src = box.querySelector("p");
+    box.querySelector("ul").replaceChildren(...cars.filter((c) => c.note)
+      .map((c) => el("li", "", genLabel(c.gen) + " " + c.body + "：" + c.note)));
+    src.replaceChildren("出典：");
+    sources.forEach(([label, url], i) => {
+      const a = link(url);
+      a.textContent = label;
+      src.append(i ? "、" : "", a);
+    });
+    box.hidden = false;
+  }
+  fetch("data/specs.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+    .then(renderSpecs)
+    .catch(() => $("specs").replaceChildren(el("p", "empty", "スペックを読み込めませんでした。再読み込みしてください。")));
+
   async function refresh() {
     try {
       const r = await fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" });

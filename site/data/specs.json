@@ -1,0 +1,1742 @@
+{
+ "sources": [
+  [
+   "トヨタ自動車75年史 2代目カスタムほか車両詳細",
+   "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60004715/index.html"
+  ],
+  [
+   "トヨタ認定中古車 カタログ",
+   "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CROWN/"
+  ],
+  [
+   "現行クロスオーバー諸元表",
+   "https://toyota.jp/pages/contents/crowncrossover/001_p_001/pdf/crowncrossover_spec_202609.pdf"
+  ],
+  [
+   "現行スポーツ諸元表",
+   "https://toyota.jp/pages/contents/crownsport/001_p_001/pdf/crownsport_spec_202510.pdf"
+  ],
+  [
+   "現行セダン諸元表",
+   "https://toyota.jp/pages/contents/crown/013_p_001/5.0/pdf/spec/crown_spec_202311.pdf"
+  ],
+  [
+   "現行エステート諸元表",
+   "https://toyota.jp/pages/contents/crownestate/002_p_001/pdf/crownestate_spec_202611.pdf"
+  ],
+  [
+   "15代目諸元表",
+   "https://toyota.jp/pages/contents/crown/011_p_001/pdf/spec/crown_spec_201806.pdf"
+  ],
+  [
+   "14代目諸元表",
+   "https://toyota.jp/pages/contents/crownroyal/003_p_005/pdf/spec/crownroyal_spec_201704.pdf"
+  ],
+  [
+   "GAZOO クラウンカタログ",
+   "https://gazoo.com/catalog/maker/TOYOTA/CROWN/"
+  ],
+  [
+   "CMグループ モデル別スペック",
+   "https://cmgroup.jp/car_model/crown/"
+  ],
+  [
+   "ノスタルジックヒーロー（2代目）",
+   "https://nosweb.jp/nostalgichero/articles/detail/2247"
+  ],
+  [
+   "ノスタルジックヒーロー（3代目ハードトップ）",
+   "https://nosweb.jp/nostalgichero/articles/detail/1602"
+  ],
+  [
+   "名車文化研究所（クラウン・ハードトップ）",
+   "https://meisha.co.jp/?p=12003"
+  ]
+ ],
+ "cars": [
+  {
+   "gen": 16,
+   "years": "2022年9月〜",
+   "body": "クロスオーバー",
+   "length": "4,930",
+   "width": "1,840",
+   "height": "1,540",
+   "wheelbase": "2,850",
+   "tread": [
+    "1,605／1,615",
+    "1,600／1,605（19インチ車）"
+   ],
+   "tire": [
+    "225/45R21",
+    "225/55R19"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "TZSH35",
+     "code": "T24A-FTS＋モーター",
+     "form": "直列4気筒 ターボ",
+     "cc": "2,393cc",
+     "power": "272PS / 6,000rpm",
+     "torque": "460N·m（46.9kgf·m）/ 2,000〜3,000rpm",
+     "trans": "Direct Shift-6AT",
+     "drive": "4WD（E-Four Advanced）"
+    },
+    {
+     "type": "AZSH34（発売時 AZSH35）",
+     "code": "A25A-FXS＋モーター",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "186PS / 6,000rpm",
+     "torque": "221N·m（22.5kgf·m）/ 3,600〜5,200rpm",
+     "trans": "電気式無段変速機",
+     "drive": "4WD（E-Four）"
+    }
+   ]
+  },
+  {
+   "gen": 16,
+   "years": "2023年11月〜",
+   "body": "スポーツ",
+   "length": "4,720",
+   "width": "1,880",
+   "height": [
+    "1,565（HEV）",
+    "1,570（PHEV）"
+   ],
+   "wheelbase": "2,770",
+   "tread": "1,605／1,615",
+   "tire": "235/45R21",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "AZSH36W",
+     "code": "A25A-FXS＋モーター",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "186PS / 6,000rpm",
+     "torque": "221N·m（22.5kgf·m）/ 3,600〜5,200rpm",
+     "trans": "電気式無段変速機",
+     "drive": "4WD（E-Four）"
+    },
+    {
+     "type": "AZSH37W",
+     "code": "A25A-FXS＋モーター（PHEV）",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "177PS / 6,000rpm",
+     "torque": "219N·m（22.3kgf·m）/ 3,600rpm",
+     "trans": "電気式無段変速機",
+     "drive": "4WD（E-Four）"
+    }
+   ],
+   "note": "2026年9月の公式カタログではHEVの型式がAZSD35Wと表示されています。"
+  },
+  {
+   "gen": 16,
+   "years": "2023年11月〜",
+   "body": "セダン",
+   "length": "5,030",
+   "width": "1,890",
+   "height": "1,475",
+   "wheelbase": "3,000",
+   "tread": "1,620／1,615",
+   "tire": [
+    "245/45ZR20",
+    "235/55R19"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "AZSH32",
+     "code": "A25A-FXS＋モーター",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "185PS / 6,000rpm",
+     "torque": "225N·m（22.9kgf·m）/ 4,200〜5,000rpm",
+     "trans": "マルチステージハイブリッドトランスミッション"
+    },
+    {
+     "type": "KZSM30",
+     "code": "燃料電池（FCB130）＋モーター",
+     "form": "燃料電池（エンジンなし）",
+     "cc": "該当なし",
+     "power": "モーター 182PS / 6,940rpm",
+     "torque": "モーター 300N·m（30.6kgf·m）/ 0〜3,267rpm",
+     "trans": "なし（電動駆動）"
+    }
+   ]
+  },
+  {
+   "gen": 16,
+   "years": "2025年3月〜",
+   "body": "エステート",
+   "length": "4,930",
+   "width": "1,880",
+   "height": "1,625",
+   "wheelbase": "2,850",
+   "tread": [
+    "1,605／1,615",
+    "1,595／1,605（19インチ車）"
+   ],
+   "tire": [
+    "235/45R21",
+    "225/55R19"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "AZSH38W",
+     "code": "A25A-FXS＋モーター",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "190PS / 6,000rpm",
+     "torque": "236N·m（24.1kgf·m）/ 4,300〜4,500rpm",
+     "trans": "電気式無段変速機",
+     "drive": "4WD（E-Four）"
+    },
+    {
+     "type": "AZSH39W",
+     "code": "A25A-FXS＋モーター（PHEV）",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "177PS / 6,000rpm",
+     "torque": "219N·m（22.3kgf·m）/ 3,600rpm",
+     "trans": "電気式無段変速機",
+     "drive": "4WD（E-Four）"
+    }
+   ]
+  },
+  {
+   "gen": 15,
+   "years": "2018年6月〜2022年7月",
+   "body": "セダン",
+   "length": "4,910",
+   "width": "1,800",
+   "height": [
+    "1,455",
+    "1,465（4WD）"
+   ],
+   "wheelbase": "2,920",
+   "tread": [
+    "1,550／1,550（18インチ車）",
+    "1,560／1,560（その他）"
+   ],
+   "tire": "225/45R18（RS アドバンス）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "GWS224",
+     "code": "8GR-FXS＋モーター",
+     "form": "V型6気筒",
+     "cc": "3,456cc",
+     "power": "299PS / 6,600rpm",
+     "torque": "356N·m（36.3kgf·m）/ 5,100rpm",
+     "trans": "マルチステージハイブリッドトランスミッション"
+    },
+    {
+     "type": "AZSH20／AZSH21（4WD）",
+     "code": "A25A-FXS＋モーター",
+     "form": "直列4気筒",
+     "cc": "2,487cc",
+     "power": "184PS / 6,000rpm",
+     "torque": "221N·m（22.5kgf·m）/ 3,800〜5,400rpm",
+     "trans": "電気式無段変速機",
+     "drive": "FR／4WD"
+    },
+    {
+     "type": "ARS220",
+     "code": "8AR-FTS",
+     "form": "直列4気筒 ターボ",
+     "cc": "1,998cc",
+     "power": "245PS / 5,200〜5,800rpm",
+     "torque": "350N·m（35.7kgf·m）/ 1,650〜4,400rpm",
+     "trans": "8速AT"
+    }
+   ],
+   "note": "トレッドは2018年発売時の公式諸元表の値です。2020年以降のRS アドバンスは1,560／1,560と表示されています。"
+  },
+  {
+   "gen": 14,
+   "years": "2012年12月〜2018年6月",
+   "body": "セダン",
+   "length": "4,895",
+   "width": "1,800",
+   "height": [
+    "1,460（ロイヤル）",
+    "1,450（アスリート）",
+    "1,465〜1,475（4WD）"
+   ],
+   "wheelbase": "2,850",
+   "tread": [
+    "1,545／1,545",
+    "1,545／1,540（4WD）"
+   ],
+   "tire": [
+    "215/60R16（2014年 ロイヤルサルーンG）",
+    "215/55R17（アスリート）",
+    "225/45R18（2014年 アスリートG）"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "AWS210",
+     "code": "2AR-FSE＋モーター",
+     "form": "直列4気筒 DOHC",
+     "cc": "2,493cc",
+     "power": "178PS / 6,000rpm",
+     "torque": "221N·m（22.5kgf·m）/ 4,200〜4,800rpm",
+     "trans": "電気式無段変速機"
+    },
+    {
+     "type": "GRS210／GRS211（4WD）",
+     "code": "4GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "2,499cc",
+     "power": "203PS / 6,400rpm",
+     "torque": "243N·m（24.8kgf·m）/ 4,800rpm",
+     "trans": "6速AT",
+     "drive": "FR／4WD"
+    },
+    {
+     "type": "GRS214",
+     "code": "2GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "3,456cc",
+     "power": "315PS / 6,400rpm",
+     "torque": "377N·m（38.4kgf·m）/ 4,800rpm",
+     "trans": "8速AT"
+    }
+   ],
+   "note": "発売時のエンジンを掲載しています。後に追加された2.0Lターボは省略しています。"
+  },
+  {
+   "gen": 13,
+   "years": "2008年2月〜2012年12月",
+   "body": "セダン",
+   "length": "4,870",
+   "width": "1,795",
+   "height": [
+    "1,470",
+    "1,485（4WD）"
+   ],
+   "wheelbase": "2,850",
+   "tread": [
+    "1,535／1,535",
+    "1,535／1,530（4WD）"
+   ],
+   "tire": [
+    "215/55R17（2010年 ロイヤルサルーンG）",
+    "215/60R16（2010年 ロイヤルサルーン i-Four）"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "GWS204",
+     "code": "2GR-FSE＋モーター",
+     "form": "V型6気筒 DOHC",
+     "cc": "3,456cc",
+     "power": "296PS / 6,400rpm",
+     "torque": "368N·m（37.5kgf·m）/ 4,800rpm",
+     "trans": "電気式無段変速機"
+    },
+    {
+     "type": "GRS204",
+     "code": "2GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "3,456cc",
+     "power": "315PS / 6,400rpm",
+     "torque": "377N·m（38.4kgf·m）/ 4,800rpm",
+     "trans": "6速AT"
+    },
+    {
+     "type": "GRS202／GRS203（4WD）",
+     "code": "3GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "2,994cc",
+     "power": "256PS / 6,200rpm",
+     "torque": "314N·m（32.0kgf·m）/ 3,600rpm",
+     "trans": "6速AT",
+     "drive": "FR／4WD"
+    },
+    {
+     "type": "GRS200／GRS201（4WD）",
+     "code": "4GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "2,499cc",
+     "power": "215PS / 6,400rpm",
+     "torque": "260N·m（26.5kgf·m）/ 3,800rpm",
+     "trans": "6速AT",
+     "drive": "FR／4WD"
+    }
+   ],
+   "note": "ハイブリッド（GWS204）は2008年5月の発売です。"
+  },
+  {
+   "gen": 12,
+   "years": "2003年12月〜2008年2月",
+   "body": "セダン",
+   "length": "4,840",
+   "width": "1,780",
+   "height": [
+    "1,470",
+    "1,485（4WD）"
+   ],
+   "wheelbase": "2,850",
+   "tread": [
+    "1,525／1,525",
+    "1,525／1,520（4WD）"
+   ],
+   "tire": "215/60R16（2004年 ロイヤルサルーンG）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "GRS182／GRS183（4WD）",
+     "code": "3GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "2,994cc",
+     "power": "256PS / 6,200rpm",
+     "torque": "314N·m（32.0kgf·m）/ 3,600rpm",
+     "trans": "6速AT",
+     "drive": "FR／4WD"
+    },
+    {
+     "type": "GRS180",
+     "code": "4GR-FSE",
+     "form": "V型6気筒 DOHC",
+     "cc": "2,499cc",
+     "power": "215PS / 6,400rpm",
+     "torque": "260N·m（26.5kgf·m）/ 3,800rpm",
+     "trans": "5速AT"
+    }
+   ],
+   "note": "発売時のエンジンを掲載しています。後に追加された3.5Lは省略しています。"
+  },
+  {
+   "gen": 11,
+   "years": "1999年9月〜2003年12月",
+   "body": "セダン",
+   "length": "4,820",
+   "width": "1,765",
+   "height": [
+    "1,455",
+    "1,470（4WD）"
+   ],
+   "wheelbase": "2,780",
+   "tread": [
+    "1,495／1,475",
+    "1,490／1,470（4WD）"
+   ],
+   "tire": "205/65R15（2001年 ロイヤルサルーンG）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS175",
+     "code": "2JZ-FSE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "220PS / 5,600rpm",
+     "torque": "294N·m（30.0kgf·m）/ 3,600rpm",
+     "trans": "5速AT"
+    },
+    {
+     "type": "JZS179",
+     "code": "2JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "220PS / 5,800rpm",
+     "torque": "294N·m（30.0kgf·m）/ 3,800rpm",
+     "trans": "4速AT",
+     "drive": "4WD"
+    },
+    {
+     "type": "JZS171",
+     "code": "1JZ-GTE",
+     "form": "直列6気筒 DOHC ターボ",
+     "cc": "2,491cc",
+     "power": "280PS / 6,200rpm",
+     "torque": "378N·m（38.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "JZS171／JZS173（4WD）",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "200PS / 6,000rpm",
+     "torque": "255N·m（26.0kgf·m）/ 4,000rpm",
+     "trans": "4速AT",
+     "drive": "FR／4WD"
+    }
+   ]
+  },
+  {
+   "gen": 11,
+   "years": "1999年12月〜2007年5月",
+   "body": "エステート",
+   "length": "4,835",
+   "width": "1,765",
+   "height": [
+    "1,510",
+    "1,525（4WD）"
+   ],
+   "wheelbase": "2,780",
+   "tread": [
+    "1,495／1,475",
+    "1,495／1,470（ターボ）",
+    "1,490／1,470（4WD）"
+   ],
+   "tire": [
+    "205/55R16（アスリートV）",
+    "215/55R16（2002年 アスリートG）"
+   ],
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS175W",
+     "code": "2JZ-FSE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "220PS / 5,600rpm",
+     "torque": "294N·m（30.0kgf·m）/ 3,600rpm",
+     "trans": "5速AT"
+    },
+    {
+     "type": "JZS171W",
+     "code": "1JZ-GTE",
+     "form": "直列6気筒 DOHC ターボ",
+     "cc": "2,491cc",
+     "power": "280PS / 6,200rpm",
+     "torque": "378N·m（38.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "JZS171W／JZS173W（4WD）",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "200PS / 6,000rpm",
+     "torque": "255N·m（26.0kgf·m）/ 4,000rpm",
+     "trans": "4速AT",
+     "drive": "FR／4WD"
+    }
+   ]
+  },
+  {
+   "gen": 10,
+   "years": "1995年8月〜1999年9月",
+   "body": "ハードトップ",
+   "length": "4,820",
+   "width": "1,760",
+   "height": [
+    "1,425",
+    "1,435（2.0L・2.4L）"
+   ],
+   "wheelbase": "2,780",
+   "tread": [
+    "1,485／1,495",
+    "1,485／1,490（2.0L・2.4L）"
+   ],
+   "tire": "205/65R15（3.0L ロイヤルサルーン）",
+   "trans": "4速AT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS155",
+     "code": "2JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "220PS / 5,600rpm",
+     "torque": "294N·m（30.0kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "JZS151",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "180PS / 6,000rpm",
+     "torque": "235N·m（24.0kgf·m）/ 4,800rpm"
+    },
+    {
+     "type": "GS151H",
+     "code": "1G-FE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "135PS / 5,600rpm",
+     "torque": "177N·m（18.0kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "LS151H",
+     "code": "2L-TE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "97PS / 3,800rpm",
+     "torque": "221N·m（22.5kgf·m）/ 2,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 10,
+   "years": "1995年12月〜1999年9月",
+   "body": "セダン",
+   "length": [
+    "4,840",
+    "4,695（5ナンバー車）"
+   ],
+   "width": [
+    "1,710",
+    "1,695（5ナンバー車）"
+   ],
+   "height": [
+    "1,450",
+    "1,460（2.0L・2.4L・4WD）"
+   ],
+   "wheelbase": "2,780",
+   "tread": [
+    "1,470／1,475",
+    "1,470／1,470（2.0L・4WD）"
+   ],
+   "tire": "195/65R15（3.0L ロイヤルサルーンG）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS155",
+     "code": "2JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "220PS / 5,600rpm",
+     "torque": "294N·m（30.0kgf·m）/ 4,000rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "JZS151／JZS153（4WD）",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "180PS / 6,000rpm",
+     "torque": "235N·m（24.0kgf·m）/ 4,800rpm",
+     "trans": "4速AT",
+     "drive": "FR／4WD"
+    },
+    {
+     "type": "GS151H／GS151",
+     "code": "1G-FE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "135PS / 5,600rpm",
+     "torque": "177N·m（18.0kgf·m）/ 4,400rpm",
+     "trans": "4速AT／5速MT"
+    },
+    {
+     "type": "LS151H／LS151",
+     "code": "2L-TE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "97PS / 3,800rpm",
+     "torque": "221N·m（22.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    }
+   ]
+  },
+  {
+   "gen": 9,
+   "years": "1991年10月〜1995年8月",
+   "body": "ハードトップ",
+   "length": "4,800",
+   "width": "1,750",
+   "height": [
+    "1,440",
+    "1,415（ロイヤルサルーンG）"
+   ],
+   "wheelbase": "2,730",
+   "tread": [
+    "1,480／1,470",
+    "1,480／1,480（ロイヤルサルーンG）"
+   ],
+   "tire": "205/65R15（1993年 ロイヤルサルーンG）",
+   "trans": "4速AT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS143／JZS145",
+     "code": "2JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "230PS / 6,000rpm",
+     "torque": "284N·m（29.0kgf·m）/ 4,800rpm"
+    },
+    {
+     "type": "JZS141",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "180PS / 6,000rpm",
+     "torque": "235N·m（24.0kgf·m）/ 4,800rpm"
+    },
+    {
+     "type": "LS141",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "100PS / 3,800rpm",
+     "torque": "221N·m（22.5kgf·m）/ 2,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 9,
+   "years": "1991年10月〜1995年12月",
+   "body": "セダン",
+   "length": [
+    "4,860",
+    "4,690（5ナンバー車）"
+   ],
+   "width": [
+    "1,720",
+    "1,695（2.0L・2.4L）"
+   ],
+   "height": "1,440〜1,470",
+   "wheelbase": "2,730",
+   "tread": [
+    "1,465／1,465（ロイヤルサルーンG）",
+    "1,465／1,455（ロイヤルサルーン）",
+    "1,455／1,400（5ナンバー車）"
+   ],
+   "tire": "195/65R15（ロイヤルサルーンG）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS135／JZS133",
+     "code": "2JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,997cc",
+     "power": "230PS / 6,000rpm",
+     "torque": "284N·m（29.0kgf·m）/ 4,800rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "JZS131",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "180PS / 6,000rpm",
+     "torque": "235N·m（24.0kgf·m）/ 4,800rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "GS131H／GS130",
+     "code": "1G-FE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "135PS / 5,600rpm",
+     "torque": "177N·m（18.0kgf·m）/ 4,400rpm",
+     "trans": "4速AT／5速MT／4速MT"
+    },
+    {
+     "type": "LS131H／LS130",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "100PS / 3,800rpm",
+     "torque": "221N·m（22.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    }
+   ],
+   "note": "8代目（130系）のボデーを改良して継続したモデルです。"
+  },
+  {
+   "gen": 9,
+   "years": "1991年10月〜1999年12月",
+   "body": "ステーションワゴン",
+   "length": [
+    "4,860",
+    "4,690（2.0L）"
+   ],
+   "width": [
+    "1,725",
+    "1,695（2.0L）"
+   ],
+   "height": [
+    "1,550（ロイヤルサルーン）",
+    "1,515"
+   ],
+   "wheelbase": "2,730",
+   "tread": "1,465／1,410（1992年 ロイヤルサルーン）",
+   "tire": "195/65R15（1992年 ロイヤルサルーン）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "JZS130G",
+     "code": "1JZ-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,491cc",
+     "power": "180PS / 6,000rpm",
+     "torque": "235N·m（24.0kgf·m）/ 4,800rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "GS130G",
+     "code": "1G-FE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "135PS / 5,600rpm",
+     "torque": "177N·m（18.0kgf·m）/ 4,400rpm",
+     "trans": "4速AT／4速MT"
+    },
+    {
+     "type": "LS130W",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "100PS / 3,800rpm",
+     "torque": "221N·m（22.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    }
+   ],
+   "note": "8代目（130系）のボデーを改良して継続したモデルです。"
+  },
+  {
+   "gen": 8,
+   "years": "1987年9月〜1991年10月",
+   "body": "4ドアハードトップ",
+   "length": [
+    "4,860（3.0L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,745（3.0L）",
+    "1,695（その他）"
+   ],
+   "height": [
+    "1,410",
+    "1,400（ロイヤルサルーンG）"
+   ],
+   "wheelbase": "2,730",
+   "tread": [
+    "1,480／1,480（ロイヤルサルーンG）",
+    "1,455／1,445（2.0L ロイヤルサルーン）",
+    "1,455／1,400（GS130）"
+   ],
+   "tire": [
+    "205/65R15（ロイヤルサルーンG）",
+    "185SR14（1990年 スーパーエディション）"
+   ],
+   "trans": "4速AT／5速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS137／MS135",
+     "code": "7M-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,954cc",
+     "power": "190PS / 5,600rpm",
+     "torque": "255N·m（26.0kgf·m）/ 3,600rpm"
+    },
+    {
+     "type": "GS131",
+     "code": "1G-GZE",
+     "form": "直列6気筒 DOHC スーパーチャージャー",
+     "cc": "1,988cc",
+     "power": "160PS / 6,000rpm",
+     "torque": "206N·m（21.0kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "GS131",
+     "code": "1G-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "140PS / 6,200rpm",
+     "torque": "173N·m（17.6kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "GS131／GS130",
+     "code": "1G-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "105PS / 5,200rpm",
+     "torque": "157N·m（16.0kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "LS130",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "94PS / 4,000rpm",
+     "torque": "201N·m（20.5kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "エンジンは1987年発売時の値です。1990年のカタログでは7M-GEが200PS・265N·m、3.0Lの全幅が1,755mmです。1988年のカタログでは1G-GZEが170PS、1G-Eに代わり1G-FE（135PS）です。"
+  },
+  {
+   "gen": 8,
+   "years": "1987年9月〜1991年10月",
+   "body": "セダン",
+   "length": [
+    "4,860（3.0L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,720（3.0L）",
+    "1,695（その他）"
+   ],
+   "height": [
+    "1,420（3.0L）",
+    "1,435〜1,450（その他）"
+   ],
+   "wheelbase": "2,730",
+   "tread": [
+    "1,455／1,400（2.0L）",
+    "1,430／1,380（スタンダード）"
+   ],
+   "tire": "185SR14（2.0L スーパーサルーン）",
+   "trans": "4速AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS137／MS135",
+     "code": "7M-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,954cc",
+     "power": "190PS / 5,600rpm",
+     "torque": "255N·m（26.0kgf·m）/ 3,600rpm"
+    },
+    {
+     "type": "GS131",
+     "code": "1G-GZE",
+     "form": "直列6気筒 DOHC スーパーチャージャー",
+     "cc": "1,988cc",
+     "power": "160PS / 6,000rpm",
+     "torque": "206N·m（21.0kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "GS131",
+     "code": "1G-GE",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "140PS / 6,200rpm",
+     "torque": "173N·m（17.6kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "GS130",
+     "code": "1G-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "105PS / 5,200rpm",
+     "torque": "157N·m（16.0kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "LS130",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "94PS / 4,000rpm",
+     "torque": "201N·m（20.5kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "1987年発売時のエンジンです。トレッドとタイヤは1988年9月のカタログ値です。"
+  },
+  {
+   "gen": 8,
+   "years": "1987年9月〜1991年10月",
+   "body": "ステーションワゴン",
+   "length": "4,690",
+   "width": "1,695",
+   "height": [
+    "1,550（ロイヤルサルーン）",
+    "1,515"
+   ],
+   "wheelbase": "2,730",
+   "tread": "1,455／1,400",
+   "tire": "195/70R14（ロイヤルサルーン）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "GS130G",
+     "code": "1G-GZE",
+     "form": "直列6気筒 DOHC スーパーチャージャー",
+     "cc": "1,988cc",
+     "power": "160PS / 6,000rpm",
+     "torque": "206N·m（21.0kgf·m）/ 4,000rpm",
+     "trans": "4速AT"
+    },
+    {
+     "type": "GS130G",
+     "code": "1G-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "105PS / 5,200rpm",
+     "torque": "157N·m（16.0kgf·m）/ 4,000rpm",
+     "trans": "4速AT／5速MT／4速MT"
+    },
+    {
+     "type": "LS130G",
+     "code": "2L-THE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "94PS / 4,000rpm",
+     "torque": "201N·m（20.5kgf·m）/ 2,400rpm",
+     "trans": "4速AT"
+    }
+   ],
+   "note": "1987年発売時のエンジンです。トレッドとタイヤは1988年9月のカタログ値です。"
+  },
+  {
+   "gen": 7,
+   "years": "1983年8月〜1987年9月",
+   "body": "4ドアハードトップ",
+   "length": [
+    "4,860（2.8L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,720（2.8L）",
+    "1,690（その他）"
+   ],
+   "height": [
+    "1,410",
+    "1,400（ロイヤルサルーンG）"
+   ],
+   "wheelbase": "2,720",
+   "tread": [
+    "1,440／1,440（ロイヤルサルーンG）",
+    "1,440／1,435（2.0L ロイヤルサルーン）"
+   ],
+   "tire": "185SR14（2.0L ロイヤルサルーン）",
+   "trans": "4速AT／5速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS123",
+     "code": "5M-GEU",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,759cc",
+     "power": "175PS / 5,600rpm",
+     "torque": "240N·m（24.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "GS121",
+     "code": "1G-GEU",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "160PS / 6,400rpm",
+     "torque": "181N·m（18.5kgf·m）/ 5,200rpm"
+    },
+    {
+     "type": "MS120",
+     "code": "M-TEU",
+     "form": "直列6気筒 OHC ターボ",
+     "cc": "1,988cc",
+     "power": "145PS / 5,600rpm",
+     "torque": "211N·m（21.5kgf·m）/ 3,000rpm"
+    },
+    {
+     "type": "GS120",
+     "code": "1G-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,400rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "LS120",
+     "code": "2L-TE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "96PS / 4,000rpm",
+     "torque": "191N·m（19.5kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "ロイヤルサルーンGのトレッドはスペック比較表（個人作成）の値です。"
+  },
+  {
+   "gen": 7,
+   "years": "1983年8月〜1987年9月",
+   "body": "セダン",
+   "length": [
+    "4,860（2.8L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,720（2.8L）",
+    "1,690（その他）"
+   ],
+   "height": [
+    "1,435",
+    "1,420（ロイヤルサルーンG）"
+   ],
+   "wheelbase": "2,720",
+   "tread": "1,440／1,440（ロイヤルサルーンG）",
+   "tire": "195/70SR14（ロイヤルサルーンG）",
+   "trans": "4速AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS123",
+     "code": "5M-GEU",
+     "form": "直列6気筒 DOHC",
+     "cc": "2,759cc",
+     "power": "175PS / 5,600rpm",
+     "torque": "240N·m（24.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "GS121",
+     "code": "1G-GEU",
+     "form": "直列6気筒 DOHC",
+     "cc": "1,988cc",
+     "power": "160PS / 6,400rpm",
+     "torque": "181N·m（18.5kgf·m）/ 5,200rpm"
+    },
+    {
+     "type": "MS120",
+     "code": "M-TEU",
+     "form": "直列6気筒 OHC ターボ",
+     "cc": "1,988cc",
+     "power": "145PS / 5,600rpm",
+     "torque": "211N·m（21.5kgf·m）/ 3,000rpm"
+    },
+    {
+     "type": "GS120",
+     "code": "1G-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,400rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "LS120",
+     "code": "2L-TE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "96PS / 4,000rpm",
+     "torque": "191N·m（19.5kgf·m）/ 2,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 7,
+   "years": "1983年8月〜1987年9月",
+   "body": "ステーションワゴン",
+   "length": "4,690",
+   "width": "1,690",
+   "height": "1,515",
+   "wheelbase": "2,720",
+   "tread": null,
+   "tire": null,
+   "trans": "4速AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "GS120G",
+     "code": "1G-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,400rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "LS120G",
+     "code": "2L-TE",
+     "form": "直列4気筒 OHC ディーゼルターボ",
+     "cc": "2,446cc",
+     "power": "96PS / 4,000rpm",
+     "torque": "191N·m（19.5kgf·m）/ 2,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 6,
+   "years": "1979年9月〜1983年8月",
+   "body": "4ドアハードトップ",
+   "length": [
+    "4,860（2.8L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,715（2.8L）",
+    "1,690（その他）"
+   ],
+   "height": "1,410",
+   "wheelbase": "2,690",
+   "tread": "1,430／1,400（2.8L）",
+   "tire": "185SR14（2.8L）",
+   "trans": "4速AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS112",
+     "code": "5M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "2,759cc",
+     "power": "145PS / 5,000rpm",
+     "torque": "230N·m（23.5kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "MS110",
+     "code": "M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 6,000rpm",
+     "torque": "167N·m（17.0kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS110",
+     "code": "M-U",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "110PS / 5,600rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "LS110",
+     "code": "L",
+     "form": "直列4気筒 OHC ディーゼル",
+     "cc": "2,188cc",
+     "power": "72PS / 4,200rpm",
+     "torque": "142N·m（14.5kgf·m）/ 2,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 6,
+   "years": "1979年9月〜1983年8月",
+   "body": "セダン",
+   "length": [
+    "4,860（2.8L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,715（2.8L）",
+    "1,690（その他）"
+   ],
+   "height": "1,435",
+   "wheelbase": "2,690",
+   "tread": "1,430／1,400（2.8L）",
+   "tire": null,
+   "trans": "4速AT／3速AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS112",
+     "code": "5M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "2,759cc",
+     "power": "145PS / 5,000rpm",
+     "torque": "230N·m（23.5kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "MS110",
+     "code": "M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 6,000rpm",
+     "torque": "167N·m（17.0kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS110",
+     "code": "M-U",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "110PS / 5,600rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "LS110",
+     "code": "L",
+     "form": "直列4気筒 OHC ディーゼル",
+     "cc": "2,188cc",
+     "power": "72PS / 4,200rpm",
+     "torque": "142N·m（14.5kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "トレッドはスペック比較表（個人作成）の値です。"
+  },
+  {
+   "gen": 6,
+   "years": "1979年9月〜1983年8月",
+   "body": "2ドアハードトップ",
+   "length": [
+    "4,860（2.8L）",
+    "4,690（その他）"
+   ],
+   "width": [
+    "1,715（2.8L）",
+    "1,690（その他）"
+   ],
+   "height": "1,410",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS112",
+     "code": "5M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "2,759cc",
+     "power": "145PS / 5,000rpm",
+     "torque": "230N·m（23.5kgf·m）/ 4,000rpm"
+    },
+    {
+     "type": "MS110",
+     "code": "M-EU",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 6,000rpm",
+     "torque": "167N·m（17.0kgf·m）/ 4,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 6,
+   "years": "1979年9月〜1983年8月",
+   "body": "ステーションワゴン",
+   "length": "4,690",
+   "width": "1,690",
+   "height": "1,470",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": "4速AT／5速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "LS110G",
+     "code": "L",
+     "form": "直列4気筒 OHC ディーゼル",
+     "cc": "2,188cc",
+     "power": "72PS / 4,200rpm",
+     "torque": "142N·m（14.5kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "乗用ワゴンとして値を確認できたディーゼル車だけを掲載しています。"
+  },
+  {
+   "gen": 5,
+   "years": "1974年10月〜1979年9月",
+   "body": "4ドアハードトップ（ピラード）",
+   "length": [
+    "4,740（2.6L）",
+    "4,655（2.0L）"
+   ],
+   "width": "1,690",
+   "height": "1,420",
+   "wheelbase": "2,690",
+   "tread": "1,430／1,400（2.0L）",
+   "tire": "D78-14（2.0L）",
+   "trans": "AT／5速MT／4速MT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS95",
+     "code": "4M",
+     "form": "直列6気筒 OHC",
+     "cc": "2,563cc",
+     "power": "140PS / 5,400rpm",
+     "torque": "206N·m（21.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "MS90",
+     "code": "M-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "135PS / 6,000rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS90",
+     "code": "M-C",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,600rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    }
+   ]
+  },
+  {
+   "gen": 5,
+   "years": "1974年10月〜1979年9月",
+   "body": "セダン",
+   "length": [
+    "4,765（2.6L）",
+    "4,690（2.0L）"
+   ],
+   "width": "1,690",
+   "height": "1,440",
+   "wheelbase": "2,690",
+   "tread": "1,430／1,400（2.6L）",
+   "tire": "D78-14（2.6L）",
+   "trans": "AT／5速MT／4速MT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS85",
+     "code": "4M",
+     "form": "直列6気筒 OHC",
+     "cc": "2,563cc",
+     "power": "140PS / 5,400rpm",
+     "torque": "206N·m（21.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "MS80",
+     "code": "M-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "135PS / 6,000rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS80",
+     "code": "M-C",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,600rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    }
+   ]
+  },
+  {
+   "gen": 5,
+   "years": "1974年10月〜1979年9月",
+   "body": "2ドアハードトップ",
+   "length": [
+    "4,740（2.6L）",
+    "4,655（2.0L）"
+   ],
+   "width": "1,690",
+   "height": "1,415",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": "AT／5速MT／4速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS95",
+     "code": "4M",
+     "form": "直列6気筒 OHC",
+     "cc": "2,563cc",
+     "power": "140PS / 5,400rpm",
+     "torque": "206N·m（21.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "MS90",
+     "code": "M-E",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "135PS / 6,000rpm",
+     "torque": "172N·m（17.5kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS90",
+     "code": "M-C",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,600rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    }
+   ]
+  },
+  {
+   "gen": 5,
+   "years": "1974年10月〜1979年9月",
+   "body": "カスタム（ワゴン）",
+   "length": [
+    "4,750（2.6L）",
+    "4,690（2.0L）"
+   ],
+   "width": "1,690",
+   "height": "1,500",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": "3速AT／4速MT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS83",
+     "code": "4M",
+     "form": "直列6気筒 OHC",
+     "cc": "2,563cc",
+     "power": "140PS / 5,400rpm",
+     "torque": "206N·m（21.0kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "MS82",
+     "code": "M-C",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,600rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    }
+   ]
+  },
+  {
+   "gen": 4,
+   "years": "1971年2月〜1974年10月",
+   "body": "セダン",
+   "length": "4,680",
+   "width": "1,690",
+   "height": "1,420",
+   "wheelbase": "2,690",
+   "tread": "1,370／1,360",
+   "tire": "6.95-14（2.6L スーパーサルーン）",
+   "trans": "3速AT／5速MT／4速MT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS60",
+     "code": "M-D",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,800rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,600rpm"
+    }
+   ],
+   "note": "トレッドはスペック比較表（個人作成）の値です。GAZOOの2.6Lスーパーサルーンは1,390／1,380と表示されています。後に追加された2.6L（4M型）は省略しています。"
+  },
+  {
+   "gen": 4,
+   "years": "1971年2月〜1974年10月",
+   "body": "2ドアハードトップ",
+   "length": "4,680",
+   "width": "1,690",
+   "height": "1,410",
+   "wheelbase": "2,690",
+   "tread": "1,390／1,380（SL）",
+   "tire": "175SR14（SL）",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS70",
+     "code": "M-B",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,800rpm",
+     "torque": "167N·m（17.0kgf·m）/ 4,400rpm"
+    },
+    {
+     "type": "MS70",
+     "code": "M-D",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "115PS / 5,800rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,600rpm"
+    }
+   ]
+  },
+  {
+   "gen": 4,
+   "years": "1971年2月〜1974年10月",
+   "body": "カスタム（ワゴン）",
+   "length": "4,690",
+   "width": "1,690",
+   "height": "1,455",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "RS66V",
+     "code": "5R",
+     "form": "直列4気筒 OHV",
+     "cc": "1,994cc",
+     "power": "98PS / 5,200rpm",
+     "torque": null
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "years": "1968年11月〜1971年2月",
+   "body": "2ドアハードトップ",
+   "length": "4,610",
+   "width": "1,690",
+   "height": "1,420",
+   "wheelbase": "2,690",
+   "tread": "1,370／1,380（SL）",
+   "tire": null,
+   "trans": "4速MT／3速AT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS51",
+     "code": "M-B",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,800rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    }
+   ],
+   "note": "スポーティ仕様SLの値です。最大トルクは同じM-B型を積むセダンSの値です。"
+  },
+  {
+   "gen": 3,
+   "years": "1967年9月〜1971年2月",
+   "body": "セダン",
+   "length": "4,665",
+   "width": "1,690",
+   "height": "1,445",
+   "wheelbase": "2,690",
+   "tread": "1,370／1,380",
+   "tire": "6.95-14（スーパーデラックス）",
+   "trans": "3速AT／2速AT／4速MT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS50",
+     "code": "M-B",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "125PS / 5,800rpm",
+     "torque": "162N·m（16.5kgf·m）/ 3,800rpm"
+    },
+    {
+     "type": "MS50",
+     "code": "M-D",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "110PS / 5,600rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,600rpm"
+    },
+    {
+     "type": "MS50",
+     "code": "M",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "105PS / 5,200rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,600rpm"
+    },
+    {
+     "type": "RS50",
+     "code": "5R",
+     "form": "直列4気筒 OHV",
+     "cc": "1,994cc",
+     "power": "93PS / 5,000rpm",
+     "torque": "147N·m（15.0kgf·m）/ 3,000rpm"
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "years": "1967年9月〜1971年2月",
+   "body": "カスタム（ワゴン）",
+   "length": "4,690",
+   "width": "1,690",
+   "height": "1,465",
+   "wheelbase": "2,690",
+   "tread": null,
+   "tire": null,
+   "trans": "3速AT／2速AT／3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "MS52",
+     "code": "M",
+     "form": "直列6気筒 OHC",
+     "cc": "1,988cc",
+     "power": "105PS / 5,200rpm",
+     "torque": "157N·m（16.0kgf·m）/ 3,600rpm"
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "years": "1962年10月〜1967年9月",
+   "body": "セダン",
+   "length": "4,610",
+   "width": "1,695",
+   "height": "1,460",
+   "wheelbase": "2,690",
+   "tread": "1,360／1,380",
+   "tire": "7.00-13",
+   "trans": null,
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "RS41",
+     "code": "3R",
+     "form": "直列4気筒 OHV",
+     "cc": "1,897cc",
+     "power": "90PS / 5,000rpm",
+     "torque": "142N·m（14.5kgf·m）/ 3,400rpm",
+     "trans": "2速AT／3速MT"
+    },
+    {
+     "type": "RS40",
+     "code": "3R-B",
+     "form": "直列4気筒 OHV",
+     "cc": "1,897cc",
+     "power": "80PS / 4,600rpm",
+     "torque": "142N·m（14.5kgf·m）/ 2,600rpm",
+     "trans": "3速MT"
+    }
+   ],
+   "note": "1965年に追加された直列6気筒2.0L（M型）は省略しています。"
+  },
+  {
+   "gen": 2,
+   "years": "1962年10月〜1967年9月",
+   "body": "カスタム（ワゴン）",
+   "length": "4,690",
+   "width": "1,695",
+   "height": "1,470",
+   "wheelbase": "2,690",
+   "tread": "1,360／1,380",
+   "tire": "7.00-13",
+   "trans": "3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "RS46G",
+     "code": "3R",
+     "form": "直列4気筒 OHV",
+     "cc": "1,897cc",
+     "power": "90PS / 5,000rpm",
+     "torque": "142N·m（14.5kgf·m）/ 3,400rpm"
+    }
+   ]
+  },
+  {
+   "gen": 1,
+   "years": "1955年1月〜1962年10月",
+   "body": "セダン",
+   "length": "4,285",
+   "width": "1,680",
+   "height": "1,525",
+   "wheelbase": "2,530",
+   "tread": "1,326／1,370",
+   "tire": "6.40-15",
+   "trans": "3速MT",
+   "drive": "FR",
+   "engines": [
+    {
+     "type": "RS",
+     "code": "R",
+     "form": "直列4気筒 OHV",
+     "cc": "1,453cc",
+     "power": "48PS / 4,000rpm",
+     "torque": "98N·m（10.0kgf·m）/ 2,400rpm"
+    }
+   ],
+   "note": "1955年発売時の値です。1960年に追加された1.9L（3R型）は省略しています。"
+  }
+ ]
+}
