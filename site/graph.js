@@ -46,6 +46,7 @@ window.CrownGraph = (() => {
     length: { label: "全長", unit: "mm", get: dim("length") },
     width: { label: "全幅", unit: "mm", get: dim("width") },
     height: { label: "全高", unit: "mm", get: dim("height") },
+    wheelbase: { label: "ホイールベース", unit: "mm", get: dim("wheelbase") },
     treadF: { label: "トレッド前", unit: "mm", get: dim("tread", 0) },
     treadR: { label: "トレッド後", unit: "mm", get: dim("tread", 1) },
     cc: { label: "エンジン排気量", unit: "cc", get: eng("cc", /^([\d,]+)cc/) },
