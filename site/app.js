@@ -205,7 +205,7 @@
     th.scope = scope;
     return th;
   }
-  function renderSpecs({ cars, sources }) {
+  function renderSpecs({ cars, sources, catchphrases }) {
     const table = el("table"), thead = el("thead"), tbody = el("tbody");
     const row = (label, cells) => {
       const tr = el("tr");
@@ -217,7 +217,7 @@
     thead.append(
       row("年代", cars.map((c) => {
         const th = headCell(null, "col");
-        th.append(el("strong", "", genLabel(c.gen)), el("span", "", c.years));
+        th.append(el("strong", "", genLabel(c.gen)), el("span", "", c.years), el("span", "catch", "「" + catchphrases[c.gen] + "」"));
         return th;
       })),
       row("ボデー形状", cars.map((c) => headCell(c.body, "col"))));
