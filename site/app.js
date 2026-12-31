@@ -5,11 +5,16 @@
   const SORTS = [["ts", "最新順"], ["views", "アクセス数順"]];
   const KIND = { official: "トヨタ公式", dealer: "販売店公式", media: "メディア" };
   const MARKET = { jp: "日本", us: "米国", tw: "台湾", other: "その他海外" };
-  const PAGE = { topics: 25, videos: 24 };
+  const PAGE = { topics: 25, videos: 24, reviews: 24 };
+  const MOODS = [["all", "すべて"], ["pos", "ポジティブ"], ["neg", "ネガティブ"]];
+  const MOOD_LABEL = { pos: "ポジティブ", neg: "ネガティブ", mid: "中間" };
+  const VARIANTS = [["all", "全タイプ"], ["crossover", "クロスオーバー"], ["sport", "スポーツ"], ["estate", "エステート"], ["sedan", "セダン"]];
+  const VARIANT_LABEL = Object.fromEntries(VARIANTS.slice(1));
+  const GENS = ["all", ...Array.from({ length: 16 }, (_, i) => 16 - i), "unknown"];
   const REFRESH_MS = 10 * 60 * 1000;
 
   let data = null;
-  const state = load("crownwatch_state", { topicsRegion: "global", videosRegion: "global", videosSort: "ts" });
+  const state = load("crownwatch_state", { topicsRegion: "global", videosRegion: "global", videosSort: "ts", mood: "all", gen: "all", variant: "all" });
   const shown = { ...PAGE };
 
   function load(key, fallback) {
@@ -90,6 +95,57 @@
     paint("videos", data.videos.filter((v) => inRegion(v.region === "jp", state.videosRegion)).sort((a, b) => b[key] - a[key]), videoItem);
   }
 
+  function reviewItem(r) {
+    const li = el("li"), a = link(r.url), meta = el("span", "meta");
+    meta.append(el("span", "mood mood--" + (r.mood || "none"), MOOD_LABEL[r.mood] || "判定なし"));
+    meta.append(el("span", r.rating ? "score" : "", r.rating ? r.rating.toFixed(1) + " / 5" : r.mood ? "見出しから推定" : ""));
+    const car = el("span", "meta");
+    car.append(el("span", "gen", r.gen ? r.gen + "代目" + (r.gen === 16 && r.variant ? " " + VARIANT_LABEL[r.variant] : "") : "世代不明"),
+      el("span", "", r.model));
+    const src = el("span", "meta");
+    src.append(el("span", "", r.source), el("time", "", r.date.slice(0, 7).replace("-", "/") + (r.rating ? "" : "頃")));
+    a.append(meta, el("span", "title", r.title), car, src);
+    li.append(a);
+    return li;
+  }
+  const moodOk = (r) => state.mood === "all" || r.mood === state.mood;
+  const genOk = (r, g) => g === "all" || (g === "unknown" ? !r.gen : r.gen === g);
+  const variantOk = (r, v) => v === "all" || r.variant === v;
+  function button(box, label, count, pressed, onClick) {
+    const b = el("button", "", label);
+    b.type = "button";
+    b.append(el("small", "", count));
+    b.setAttribute("aria-pressed", pressed);
+    b.disabled = !count && !pressed;
+    b.addEventListener("click", () => {
+      onClick();
+      save("crownwatch_state", state);
+      shown.reviews = PAGE.reviews;
+      const at = [...box.children].indexOf(b);
+      renderReviews();
+      box.children[at]?.focus();
+    });
+    box.append(b);
+  }
+  function renderReviews() {
+    if (!data) return;
+    const all = data.reviews || [];
+    for (const id of ["reviews-mood", "reviews-gen", "reviews-variant"]) $(id).replaceChildren();
+    const inScope = (r) => genOk(r, state.gen) && (state.gen !== 16 || variantOk(r, state.variant));
+    for (const [v, label] of MOODS) {
+      button($("reviews-mood"), label, all.filter((r) => inScope(r) && (v === "all" || r.mood === v)).length, state.mood === v, () => { state.mood = v; });
+    }
+    for (const g of GENS) {
+      const label = g === "all" ? "全世代" : g === "unknown" ? "世代不明" : g === 16 ? "16代目（現行）" : g === 1 ? "初代" : g + "代目";
+      button($("reviews-gen"), label, all.filter((r) => moodOk(r) && genOk(r, g)).length, state.gen === g, () => { state.gen = g; state.variant = "all"; });
+    }
+    $("reviews-variant").hidden = state.gen !== 16;
+    for (const [v, label] of VARIANTS) {
+      button($("reviews-variant"), label, all.filter((r) => r.gen === 16 && moodOk(r) && variantOk(r, v)).length, state.variant === v, () => { state.variant = v; });
+    }
+    paint("reviews", all.filter((r) => moodOk(r) && inScope(r)), reviewItem);
+  }
+
   function segment(id, options, key, name, render) {
     const box = $(id);
     for (const [value, label] of options) {
@@ -112,6 +168,8 @@
   $("topics-more").addEventListener("click", () => { shown.topics += PAGE.topics; renderTopics(); });
   $("videos-more").addEventListener("click", () => { shown.videos += PAGE.videos; renderVideos(); });
 
+  $("reviews-more").addEventListener("click", () => { shown.reviews += PAGE.reviews; renderReviews(); });
+
   async function refresh() {
     try {
       const r = await fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" });
@@ -123,7 +181,7 @@
       $("dot").className = "status__dot" + (stale ? " is-stale" : "");
       $("updated").textContent = timeFmt.format(data.generated_at * 1000) + " 更新" +
         (data.errors.length ? "(一部の取得元が応答なし)" : "");
-      if (changed) { renderTopics(); renderVideos(); }
+      if (changed) { renderTopics(); renderVideos(); renderReviews(); }
     } catch {
       $("dot").className = "status__dot is-error";
       $("updated").textContent = "データを読み込めませんでした。再読み込みしてください。";

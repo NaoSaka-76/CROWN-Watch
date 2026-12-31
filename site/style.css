@@ -68,7 +68,35 @@ h2 { margin: 0; font-size: 1.2rem; font-weight: 700; }
 .empty { padding: 32px 20px; color: var(--muted); grid-column: 1 / -1; }
 footer { max-width: 1440px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: .78rem; }
 
+/* 口コミ */
+nav { display: flex; gap: 4px; }
+nav a { padding: 8px 10px; border-radius: 6px; color: var(--muted); font-size: .86rem; font-weight: 500; }
+nav a:hover { color: var(--ink); background: var(--raised); }
+.panel { scroll-margin-top: 84px; }
+.panel--wide { grid-column: 1 / -1; }
+.seg small, .chips small { margin-left: 6px; font-size: .74rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+.seg[hidden] { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.chips button { border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--muted); font: 500 .82rem/1 var(--body); padding: 9px 11px; cursor: pointer; }
+.chips button:hover:not(:disabled) { color: var(--ink); border-color: var(--accent); }
+.chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.chips button:disabled, .seg button:disabled { opacity: .4; cursor: default; }
+.reviews { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; padding: 14px; }
+.reviews a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 13px 14px; border: 1px solid var(--line); border-radius: 9px; }
+.reviews a:hover { background: var(--raised); }
+.reviews .title { margin: 2px 0 auto; }
+.mood { font-weight: 700; border-radius: 4px; padding: 1px 7px; }
+.mood--pos { background: #16382c; color: #7bd6ac; }
+.mood--neg { background: #43201f; color: #f39c94; }
+.mood--mid, .mood--none { background: var(--raised); color: var(--muted); }
+.score, .gen { color: var(--ink); font-weight: 700; }
+.note { margin: 0; padding: 14px 20px 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+
 @media (max-width: 560px) {
+  .seg { max-width: 100%; overflow-x: auto; }
+  nav { order: 3; width: 100%; }
+  nav a { padding: 6px 10px 6px 0; }
+  .panel { scroll-margin-top: 130px; }
   .masthead__inner, .board { padding-left: 12px; padding-right: 12px; }
   h1 { font-size: 1.6rem; }
   .status { margin-left: 0; width: 100%; }
