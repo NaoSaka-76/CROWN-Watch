@@ -7,6 +7,7 @@
 - **YouTube**: 最新順・アクセス数順 × Global・日本・海外
 - **口コミ**: ポジティブ・ネガティブ × 世代(初代〜16代目) × 現行タイプ(クロスオーバー・スポーツ・エステート・セダン)。1日1回更新
 - **Spec**: 初代〜16代目をボデー形状別に並べた諸元比較表。`site/data/specs.json` を手作業で更新する静的データ(出典は画面下部に掲載)
+- **グラフ**: Specの散布図。縦軸・横軸を選択し、PDF(グラフのみ)とExcel(軸情報・グラフ・元の数値)に出力
 
 ## ローカル実行
 
@@ -22,6 +23,7 @@ python -m http.server -d site 8000
 - `scripts/sources/events.py` イベントの検索語・判定・開催日の読み取り。SNS投稿は `MANUAL` に手作業で追加
 - `scripts/sources/youtube.py` 動画検索語と日本/海外の判定
 - `scripts/sources/reviews.py` 口コミの取得・評価判定・世代判定
+- `site/graph.js` 散布図の描画とPDF・Excel出力(外部ライブラリなし)。寸法の「（2.0L）」等の但し書きは `pick` でエンジンに対応付け
 - `.github/workflows/update-dashboard.yml` 30分おきの更新とGitHub Pages公開
 
 ## 既知の制約

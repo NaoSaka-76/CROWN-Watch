@@ -16,7 +16,7 @@
   <div class="masthead__inner">
     <svg class="masthead__mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M3 18 1.5 4 9 10l7-9 7 9 7.5-6L29 18z" fill="currentColor"/><path d="M3 21.5h26" stroke="currentColor" stroke-width="2"/></svg>
     <h1>CROWN Watch</h1>
-    <nav aria-label="カテゴリー"><a href="#p-topics">トピックス</a><a href="#p-events">イベント</a><a href="#p-videos">YouTube</a><a href="#p-reviews">口コミ</a><a href="#p-specs">Spec</a></nav>
+    <nav aria-label="カテゴリー"><a href="#p-topics">トピックス</a><a href="#p-events">イベント</a><a href="#p-videos">YouTube</a><a href="#p-reviews">口コミ</a><a href="#p-specs">Spec</a><a href="#p-graph">グラフ</a></nav>
     <p class="status"><span class="status__dot" id="dot"></span><span id="updated">読み込み中</span></p>
   </div>
 </header>
@@ -94,11 +94,38 @@
       <details id="specs-notes" hidden><summary>車両ごとの補足と出典</summary><ul></ul><p></p></details>
     </div>
   </section>
+
+  <section class="panel" id="p-graph" aria-labelledby="h-graph">
+    <div class="panel__head">
+      <h2 id="h-graph">グラフ</h2>
+      <span class="count" id="graph-count"></span>
+    </div>
+    <div class="controls graph-controls">
+      <label>横軸 <select id="graph-x"></select></label>
+      <label>縦軸 <select id="graph-y"></select></label>
+      <span class="graph-files">
+        <button type="button" id="graph-pdf">PDFで保存</button>
+        <button type="button" id="graph-xlsx">Excelで保存</button>
+      </span>
+      <span id="graph-status" role="status"></span>
+    </div>
+    <div class="graph-wrap">
+      <div class="graph" id="graph" role="region" aria-labelledby="h-graph" tabindex="0"></div>
+      <div class="graph-tip" id="graph-tip" hidden></div>
+    </div>
+    <div class="note">
+      <p>点はエンジンごとの値です。点に触れると、車両とエンジン型式を表示します。同じ値の車両は1つの点にまとめ、ボデー形状が異なる場合は色を分けています。「HT」はハードトップの略です。</p>
+      <p>寸法が排気量などで分かれる場合は、そのエンジンに対応する値を使っています。対応が資料から分からない場合は代表値、範囲で示された寸法は中央値です。燃料電池車はエンジンの項目に含みません。</p>
+      <p id="graph-missing"></p>
+      <details><summary>グラフの数値を表で見る</summary><div class="graph-table" id="graph-table"></div></details>
+    </div>
+  </section>
 </main>
 
 <footer>
   <p>公開情報を自動収集した非公式ダッシュボードです。トヨタ自動車および販売店が運営するものではありません。記事の日付はGoogle News等の掲載日、動画の投稿時期はYouTubeの表示に基づく概算です。灰色の小さな見出しは機械翻訳です。</p>
 </footer>
+<script src="graph.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

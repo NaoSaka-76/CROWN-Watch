@@ -291,8 +291,18 @@
   }
   fetch("data/specs.json", { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
-    .then(renderSpecs)
-    .catch(() => $("specs").replaceChildren(el("p", "empty", "スペックを読み込めませんでした。再読み込みしてください。")));
+    .then((specs) => {
+      renderSpecs(specs);
+      try {
+        window.CrownGraph.init(specs);
+      } catch (e) { // グラフの不具合でSpecの表まで消さない
+        console.error(e);
+        $("graph").replaceChildren(el("p", "empty", "グラフを表示できませんでした。再読み込みしてください。"));
+      }
+    })
+    .catch(() => {
+      for (const id of ["specs", "graph"]) $(id).replaceChildren(el("p", "empty", "スペックを読み込めませんでした。再読み込みしてください。"));
+    });
 
   async function refresh() {
     try {
