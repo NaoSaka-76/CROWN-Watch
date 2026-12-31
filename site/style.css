@@ -50,6 +50,11 @@ h2 { margin: 0; font-size: 1.2rem; font-weight: 700; }
 .kind--official { color: var(--official); }
 .kind--dealer { color: var(--dealer); }
 .kind--media { color: var(--media); }
+.kind--video { color: #ec9a94; }
+.kind--sns { color: #8dbbea; }
+.held { color: var(--ink); }
+.sns a { display: inline-block; margin: 0 4px 6px 0; padding: 5px 10px; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); }
+.sns a:hover { border-color: var(--accent); }
 .new { background: var(--accent); color: var(--accent-ink); font: 700 .7rem/1 var(--display); padding: 3px 6px; border-radius: 4px; }
 .title { display: block; margin-top: 3px; font-weight: 500; overflow-wrap: anywhere; }
 .ja { display: block; margin-top: 2px; color: var(--muted); font-size: .82rem; }

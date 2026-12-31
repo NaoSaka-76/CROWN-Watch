@@ -4,8 +4,10 @@
   const REGIONS = [["global", "Global"], ["jp", "日本"], ["overseas", "海外"]];
   const SORTS = [["ts", "最新順"], ["views", "アクセス数順"]];
   const KIND = { official: "トヨタ公式", dealer: "販売店公式", media: "メディア" };
+  const EVENT_KINDS = [["all", "すべて"], ["event", "販売店・公式"], ["meet", "オフ会"]];
+  const ORIGIN = { official: ["official", "トヨタ公式"], dealer: ["dealer", "販売店公式"], media: ["media", "メディア"], video: ["video", "YouTube"], sns: ["sns", "SNS"] };
   const MARKET = { jp: "日本", us: "米国", tw: "台湾", other: "その他海外" };
-  const PAGE = { topics: 10, videos: 24, reviews: 24 };
+  const PAGE = { topics: 10, events: 10, videos: 24, reviews: 24 };
   const MOODS = [["all", "すべて"], ["pos", "ポジティブ"], ["neg", "ネガティブ"]];
   const MOOD_LABEL = { pos: "ポジティブ", neg: "ネガティブ", mid: "中間" };
   const VARIANTS = [["all", "全タイプ"], ["crossover", "クロスオーバー"], ["sport", "スポーツ"], ["estate", "エステート"], ["sedan", "セダン"]];
@@ -14,7 +16,7 @@
   const REFRESH_MS = 10 * 60 * 1000;
 
   let data = null;
-  const state = load("crownwatch_state", { topicsRegion: "global", videosRegion: "global", videosSort: "ts", mood: "all", gen: "all", variant: "all" });
+  const state = load("crownwatch_state", { topicsRegion: "global", eventsKind: "all", videosRegion: "global", videosSort: "ts", mood: "all", gen: "all", variant: "all" });
   const shown = { ...PAGE };
 
   function load(key, fallback) {
@@ -77,6 +79,24 @@
     return li;
   }
 
+  // 開催日は日本時間の日付(YYYY-MM-DD)なので文字列のまま比較できる
+  const today = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(Date.now());
+  const slash = (d) => d.replaceAll("-", "/");
+  function eventItem(e) {
+    const li = el("li"), a = link(e.url), meta = el("span", "meta"), [cls, label] = ORIGIN[e.origin];
+    if (e.start) {
+      const now = today();
+      if (e.end >= now) meta.append(el("span", "new", e.start > now ? "開催予定" : "開催中"));
+      meta.append(el("strong", "held", "開催 " + slash(e.start) + (e.end > e.start ? "〜" + slash(e.end).slice(e.end.slice(0, 4) === e.start.slice(0, 4) ? 5 : 0) : "")));
+    } else {
+      meta.append(el("span", "", e.origin === "video" ? ago(e.ts) + "に投稿" : dateFmt.format(e.ts * 1000) + " 掲載"));
+    }
+    meta.append(el("span", "kind kind--" + cls, label), el("span", "", e.kind === "meet" ? "オフ会・ミーティング" : "イベント"), el("span", "", e.source));
+    a.append(meta, el("span", "title", e.title));
+    li.append(a);
+    return li;
+  }
+
   const inRegion = (isJp, region) => region === "global" || (region === "jp") === isJp;
   function paint(name, items, build) {
     const list = $(name);
@@ -88,6 +108,14 @@
   function renderTopics() {
     if (!data) return;
     paint("topics", data.topics.filter((t) => inRegion(t.market === "jp", state.topicsRegion)).sort((a, b) => b.ts - a.ts), topicItem);
+  }
+  function renderEvents() {
+    if (!data) return;
+    // これから開催されるものを近い順に先頭へ、残りは新しい順
+    const now = today(), upcoming = (e) => Boolean(e.end && e.end >= now);
+    const key = (e) => (e.start ? Date.parse(e.start + "T00:00+09:00") / 1000 : e.ts);
+    paint("events", (data.events || []).filter((e) => state.eventsKind === "all" || e.kind === state.eventsKind)
+      .sort((a, b) => upcoming(b) - upcoming(a) || (upcoming(a) ? key(a) - key(b) : key(b) - key(a))), eventItem);
   }
   function renderVideos() {
     if (!data) return;
@@ -163,9 +191,11 @@
     }
   }
   segment("topics-region", REGIONS, "topicsRegion", "topics", renderTopics);
+  segment("events-kind", EVENT_KINDS, "eventsKind", "events", renderEvents);
   segment("videos-sort", SORTS, "videosSort", "videos", renderVideos);
   segment("videos-region", REGIONS, "videosRegion", "videos", renderVideos);
   $("topics-more").addEventListener("click", () => { shown.topics += PAGE.topics; renderTopics(); });
+  $("events-more").addEventListener("click", () => { shown.events += PAGE.events; renderEvents(); });
   $("videos-more").addEventListener("click", () => { shown.videos += PAGE.videos; renderVideos(); });
 
   $("reviews-more").addEventListener("click", () => { shown.reviews += PAGE.reviews; renderReviews(); });
@@ -275,7 +305,7 @@
       $("dot").className = "status__dot" + (stale ? " is-stale" : "");
       $("updated").textContent = timeFmt.format(data.generated_at * 1000) + " 更新" +
         (data.errors.length ? "(一部の取得元が応答なし)" : "");
-      if (changed) { renderTopics(); renderVideos(); renderReviews(); }
+      if (changed) { renderTopics(); renderEvents(); renderVideos(); renderReviews(); }
     } catch {
       $("dot").className = "status__dot is-error";
       $("updated").textContent = "データを読み込めませんでした。再読み込みしてください。";

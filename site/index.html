@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CROWN Watch</title>
-<meta name="description" content="トヨタ クラウンの最新トピックス・歴代モデルのYouTube動画・口コミを自動収集し、歴代スペックを一覧できる非公式ダッシュボード">
+<meta name="description" content="トヨタ クラウンの最新トピックス・イベント・歴代モデルのYouTube動画・口コミを自動収集し、歴代スペックを一覧できる非公式ダッシュボード">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23151320'/%3E%3Cpath d='M6 22 5 10l6 5 5-8 5 8 6-5-1 12z' fill='%23d3a678'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@
   <div class="masthead__inner">
     <svg class="masthead__mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M3 18 1.5 4 9 10l7-9 7 9 7.5-6L29 18z" fill="currentColor"/><path d="M3 21.5h26" stroke="currentColor" stroke-width="2"/></svg>
     <h1>CROWN Watch</h1>
-    <nav aria-label="カテゴリー"><a href="#p-topics">トピックス</a><a href="#p-videos">YouTube</a><a href="#p-reviews">口コミ</a><a href="#p-specs">Spec</a></nav>
+    <nav aria-label="カテゴリー"><a href="#p-topics">トピックス</a><a href="#p-events">イベント</a><a href="#p-videos">YouTube</a><a href="#p-reviews">口コミ</a><a href="#p-specs">Spec</a></nav>
     <p class="status"><span class="status__dot" id="dot"></span><span id="updated">読み込み中</span></p>
   </div>
 </header>
@@ -32,6 +32,26 @@
     </div>
     <ul class="topics" id="topics"></ul>
     <button class="more" id="topics-more" type="button" hidden>さらに表示</button>
+  </section>
+
+  <section class="panel" id="p-events" aria-labelledby="h-events">
+    <div class="panel__head">
+      <h2 id="h-events">イベント</h2>
+      <span class="count" id="events-count"></span>
+    </div>
+    <div class="controls">
+      <div class="seg" id="events-kind" role="group" aria-label="イベントの種類"></div>
+    </div>
+    <ul class="topics" id="events"></ul>
+    <button class="more" id="events-more" type="button" hidden>さらに表示</button>
+    <div class="note">
+      <p class="sns">SNSで探す：
+        <a href="https://x.com/search?q=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%AA%E3%83%95%E4%BC%9A&amp;f=live" target="_blank" rel="noopener noreferrer">X「クラウン オフ会」</a>
+        <a href="https://www.facebook.com/search/events/?q=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%AA%E3%83%95%E4%BC%9A" target="_blank" rel="noopener noreferrer">Facebookイベント</a>
+        <a href="https://www.instagram.com/explore/tags/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%AA%E3%83%95%E4%BC%9A/" target="_blank" rel="noopener noreferrer">Instagram #クラウンオフ会</a>
+        <a href="https://www.google.com/search?q=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%AA%E3%83%95%E4%BC%9A%20site%3Aminkara.carview.co.jp" target="_blank" rel="noopener noreferrer">みんカラ（Google検索）</a></p>
+      <p>「開催」は見出しから読み取った開催日です。それ以外は記事の掲載日や動画の投稿時期で、開催日とは異なります。XやFacebookの投稿は規約により自動収集していないため、上のリンクからご確認ください（ログインが必要な場合があります）。参加前に、必ず主催者の最新情報をご確認ください。</p>
+    </div>
   </section>
 
   <section class="panel" id="p-videos" aria-labelledby="h-videos">
