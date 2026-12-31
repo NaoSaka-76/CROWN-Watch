@@ -37,6 +37,11 @@ jobs:
         env:
           PREVIOUS_URL: ${{ steps.pages.outputs.base_url }}/data/latest.json
         run: python fetch_data.py
+      - name: Version static assets
+        # CSS/JSのURLに版番号を付け、更新後にブラウザの古いキャッシュが使われないようにする
+        run: |
+          sed -i "s/\(style\.css\|app\.js\)\"/\1?v=${GITHUB_SHA::8}\"/" site/index.html
+          test "$(grep -c "?v=${GITHUB_SHA::8}" site/index.html)" = 2
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
