@@ -31,7 +31,6 @@ h1 { margin: 0; font: 700 2rem/1 var(--display); letter-spacing: .02em; }
 .status__dot.is-error { background: #e56a6a; }
 
 .board { max-width: 1440px; margin: 0 auto; padding: 24px; display: grid; gap: 24px; align-items: start; }
-@media (min-width: 1080px) { .board { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
 .panel__head { display: flex; align-items: baseline; justify-content: space-between; padding: 18px 20px 0; }
 h2 { margin: 0; font-size: 1.2rem; font-weight: 700; }
@@ -73,7 +72,6 @@ nav { display: flex; gap: 4px; }
 nav a { padding: 8px 10px; border-radius: 6px; color: var(--muted); font-size: .86rem; font-weight: 500; }
 nav a:hover { color: var(--ink); background: var(--raised); }
 .panel { scroll-margin-top: 84px; }
-.panel--wide { grid-column: 1 / -1; }
 .seg small, .chips small { margin-left: 6px; font-size: .74rem; font-weight: 400; font-variant-numeric: tabular-nums; }
 .seg[hidden] { display: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }

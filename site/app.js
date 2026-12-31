@@ -5,7 +5,7 @@
   const SORTS = [["ts", "最新順"], ["views", "アクセス数順"]];
   const KIND = { official: "トヨタ公式", dealer: "販売店公式", media: "メディア" };
   const MARKET = { jp: "日本", us: "米国", tw: "台湾", other: "その他海外" };
-  const PAGE = { topics: 25, videos: 24, reviews: 24 };
+  const PAGE = { topics: 10, videos: 24, reviews: 24 };
   const MOODS = [["all", "すべて"], ["pos", "ポジティブ"], ["neg", "ネガティブ"]];
   const MOOD_LABEL = { pos: "ポジティブ", neg: "ネガティブ", mid: "中間" };
   const VARIANTS = [["all", "全タイプ"], ["crossover", "クロスオーバー"], ["sport", "スポーツ"], ["estate", "エステート"], ["sedan", "セダン"]];
